@@ -11,7 +11,7 @@ function App() {
     <>
       <div className="App">
 
-        <h1>Leonardo react</h1>
+        <h1>React</h1>
         </div>
     </>
   )
